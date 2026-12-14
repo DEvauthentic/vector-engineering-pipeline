@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 436" width="540" height="436">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#111111"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1E3A5F"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#991B1B"/>
+    </marker>
+  </defs>
+
+  <!-- ==================== COUCHE 0 : ENTRÉES & RESSOURCES ==================== -->
+  <text x="8" y="13" font-family="JetBrains Mono" font-size="7.2" font-weight="700" fill="#1E3A5F">COUCHE 0 · ENTRÉES CONTRÔLÉES &amp; DÉPENDANCES ISOLÉES</text>
+  <rect x="8" y="19" width="154" height="42" fill="#FFFFFF" stroke="#111111" stroke-width="0.75"/>
+  <text x="16" y="34" font-family="Inter" font-size="8.4" font-weight="700" fill="#111111">Brief &amp; Direction Artistique</text>
+  <text x="16" y="48" font-family="JetBrains Mono" font-size="6.8" fill="#4B5563">Positionnement · Palette · Grille</text>
+
+  <rect x="176" y="19" width="172" height="42" fill="#FFFFFF" stroke="#111111" stroke-width="0.75"/>
+  <text x="184" y="34" font-family="Inter" font-size="8.4" font-weight="700" fill="#111111">Coffre Polices Statiques (OFL)</text>
+  <text x="184" y="48" font-family="JetBrains Mono" font-size="6.8" fill="#4B5563">66 familles · OS/2 + PS patchés</text>
+
+  <rect x="362" y="19" width="170" height="42" fill="#FFFFFF" stroke="#111111" stroke-width="0.75"/>
+  <text x="370" y="34" font-family="Inter" font-size="8.4" font-weight="700" fill="#111111">Profils &amp; Normes Prépresse</text>
+  <text x="370" y="48" font-family="JetBrains Mono" font-size="6.8" fill="#4B5563">ISO Coated v2 (FOGRA39) · Bleed 3 mm</text>
+
+  <!-- Connectors Layer 0 -> Layer 1 -->
+  <line x1="85" y1="61" x2="85" y2="83" stroke="#111111" stroke-width="0.9" marker-end="url(#arr)"/>
+  <line x1="85" y1="72" x2="320" y2="72" stroke="#111111" stroke-width="0.8"/>
+  <line x1="320" y1="72" x2="320" y2="83" stroke="#111111" stroke-width="0.9" marker-end="url(#arr)"/>
+
+  <!-- ==================== COUCHE 1 : SYNTHÈSE DE FORME (DUAL-PATH) ==================== -->
+  <rect x="8" y="86" width="468" height="86" fill="#FAFAFA" stroke="#9CA3AF" stroke-width="0.7" stroke-dasharray="4 3"/>
+  <text x="16" y="100" font-family="JetBrains Mono" font-size="7.2" font-weight="700" fill="#1E3A5F">COUCHE 1 · MOTEUR DE SYNTHÈSE DE FORME (DOUBLE VOIE)</text>
+
+  <!-- Branch A -->
+  <rect x="18" y="108" width="186" height="54" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+  <text x="26" y="122" font-family="JetBrains Mono" font-size="7" font-weight="700" fill="#1E3A5F">VOIE A · ANALYTIQUE PURE</text>
+  <text x="26" y="135" font-family="Inter" font-size="8" font-weight="600" fill="#111111">Synthèse Bézier cubique Python</text>
+  <text x="26" y="148" font-family="JetBrains Mono" font-size="6.7" fill="#4B5563">Arcs k=0.55228 · Tracés fermés M/C/Z</text>
+
+  <!-- Branch B -->
+  <rect x="218" y="108" width="248" height="54" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+  <text x="226" y="122" font-family="JetBrains Mono" font-size="7" font-weight="700" fill="#1E3A5F">VOIE B · ORGANIQUE &amp; BICOUCHE</text>
+  <text x="226" y="135" font-family="Inter" font-size="8" font-weight="600" fill="#111111">Forme libre → NumPy Lab/RGB → PIL 2× → vtracer</text>
+  <text x="226" y="148" font-family="JetBrains Mono" font-size="6.7" fill="#4B5563">Mask_Ink + Mask_Acc disjoints · 0 halo gris</text>
+
+  <!-- Connectors Layer 1 -> Layer 2 -->
+  <line x1="111" y1="162" x2="111" y2="191" stroke="#111111" stroke-width="0.9" marker-end="url(#arr)"/>
+  <line x1="342" y1="162" x2="342" y2="191" stroke="#111111" stroke-width="0.9" marker-end="url(#arr)"/>
+  <!-- Font vault feed directly into Layer 2 -->
+  <path d="M 262 61 L 262 78 L 494 78 L 494 214 L 478 214" fill="none" stroke="#1E3A5F" stroke-width="0.85" stroke-dasharray="3 2" marker-end="url(#arr-blue)"/>
+  <text x="488" y="138" font-family="JetBrains Mono" font-size="6.3" fill="#1E3A5F" transform="rotate(90 488 138)">POLICES .TTF/.OTF</text>
+
+  <!-- ==================== COUCHE 2 : ASSEMBLAGE & TYPOGRAPHIE ==================== -->
+  <rect x="8" y="194" width="468" height="60" fill="#FFFFFF" stroke="#111111" stroke-width="0.9"/>
+  <text x="16" y="208" font-family="JetBrains Mono" font-size="7.2" font-weight="700" fill="#1E3A5F">COUCHE 2 · MOTEUR TYPOGRAPHIQUE &amp; ASSEMBLAGE PARAMÉTRIQUE</text>
+
+  <rect x="18" y="215" width="212" height="31" fill="#F8F8F8" stroke="#D1D5DB" stroke-width="0.6"/>
+  <text x="26" y="228" font-family="Inter" font-size="7.9" font-weight="600" fill="#111111">Vectorisation glyphes (fontTools)</text>
+  <text x="26" y="240" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">SVGPathPen + TransformPen · tracking_em</text>
+
+  <line x1="230" y1="230" x2="250" y2="230" stroke="#111111" stroke-width="0.85" marker-end="url(#arr)"/>
+
+  <rect x="252" y="215" width="214" height="31" fill="#F8F8F8" stroke="#D1D5DB" stroke-width="0.6"/>
+  <text x="260" y="228" font-family="Inter" font-size="7.9" font-weight="600" fill="#111111">Générateur 12 SVG Maîtres</text>
+  <text x="260" y="240" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">Horiz/Empilé/Icône × Clair/Sombre/K100</text>
+
+  <!-- Connector Layer 2 -> Layer 3 -->
+  <line x1="242" y1="254" x2="242" y2="275" stroke="#111111" stroke-width="1.0" marker-end="url(#arr)"/>
+  <text x="249" y="268" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">*.svg (viewBox normalisé)</text>
+
+  <!-- ==================== COUCHE 3 : PORTE D'AUDIT (QUALITY GATE) ==================== -->
+  <rect x="8" y="278" width="468" height="54" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="8" y="278" width="4" height="54" fill="#1E3A5F"/>
+  <text x="20" y="293" font-family="JetBrains Mono" font-size="7.4" font-weight="700" fill="#1E3A5F">COUCHE 3 · PORTE DE CONTRÔLE QUALITÉ BLOQUANTE (QUALITY GATE)</text>
+  <text x="20" y="308" font-family="JetBrains Mono" font-size="7.0" fill="#111111">svg_audit_compliance(strict_print=True)  |  text=0 · stroke=0 · raster=0 · filter=0 · opacity=0</text>
+  <text x="20" y="322" font-family="Inter" font-size="7.6" fill="#374151">Contraste WCAG 2.1 (≥ 4,5:1) · Vérification visuelle humaine : test K100, réduction 16 px, équilibre optique</text>
+
+  <!-- Feedback Loop REJECT -> Layer 1 -->
+  <path d="M 476 305 L 522 305 L 522 128 L 478 128" fill="none" stroke="#991B1B" stroke-width="0.95" stroke-dasharray="3 2" marker-end="url(#arr-red)"/>
+  <text x="530" y="255" font-family="JetBrains Mono" font-size="6.5" font-weight="700" fill="#991B1B" transform="rotate(-90 530 255)">SI ÉCHEC : REJET &amp; CORRECTION</text>
+
+  <!-- Connector Layer 3 -> Layer 4 (Clean horizontal distribution bus, ZERO label collision) -->
+  <line x1="242" y1="332" x2="242" y2="350" stroke="#111111" stroke-width="1.0"/>
+  <text x="250" y="344" font-family="JetBrains Mono" font-size="6.7" font-weight="700" fill="#166534">SI COMPLIANT = TRUE</text>
+  <line x1="89" y1="350" x2="435" y2="350" stroke="#111111" stroke-width="0.95"/>
+  <line x1="89" y1="350" x2="89" y2="371" stroke="#111111" stroke-width="0.95" marker-end="url(#arr)"/>
+  <line x1="254" y1="350" x2="254" y2="371" stroke="#111111" stroke-width="0.95" marker-end="url(#arr)"/>
+  <line x1="435" y1="350" x2="435" y2="371" stroke="#111111" stroke-width="0.95" marker-end="url(#arr)"/>
+
+  <!-- ==================== COUCHE 4 : COMPILATEURS DE PRODUCTION ==================== -->
+  <text x="8" y="345" font-family="JetBrains Mono" font-size="7.0" font-weight="700" fill="#1E3A5F">COUCHE 4 · COMPILATEURS DE PRODUCTION</text>
+
+  <!-- Target 1: Web & Raster -->
+  <rect x="8" y="374" width="162" height="58" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+  <text x="16" y="388" font-family="JetBrains Mono" font-size="7" font-weight="700" fill="#1E3A5F">CIBLE WEB &amp; APP</text>
+  <text x="16" y="401" font-family="Inter" font-size="7.8" font-weight="600" fill="#111111">Resvg / CairoSVG + PIL</text>
+  <text x="16" y="413" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">PNG 600 DPI RGBA</text>
+  <text x="16" y="424" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">Favicons · PWA Maskable 20%</text>
+
+  <!-- Target 2: Editorial -->
+  <rect x="182" y="374" width="144" height="58" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+  <text x="190" y="388" font-family="JetBrains Mono" font-size="7" font-weight="700" fill="#1E3A5F">CIBLE ÉDITORIALE</text>
+  <text x="190" y="401" font-family="Inter" font-size="7.8" font-weight="600" fill="#111111">Typst (isolé OS)</text>
+  <text x="190" y="413" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">--ignore-system-fonts</text>
+  <text x="190" y="424" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">Brand Book PDF vectoriel</text>
+
+  <!-- Target 3: Print CMJN -->
+  <rect x="338" y="374" width="194" height="58" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+  <text x="346" y="388" font-family="JetBrains Mono" font-size="7" font-weight="700" fill="#1E3A5F">CIBLE IMPRESSION &amp; ATELIER</text>
+  <text x="346" y="401" font-family="Inter" font-size="7.8" font-weight="600" fill="#111111">pypdf → Ghostscript → Preflight</text>
+  <text x="346" y="413" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">TrimBox / BleedBox 3 mm · EPS L2</text>
+  <text x="346" y="424" font-family="JetBrains Mono" font-size="6.6" fill="#4B5563">PDF DeviceCMYK FOGRA39 (0 warn)</text>
+</svg>
