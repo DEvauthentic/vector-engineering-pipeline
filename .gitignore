@@ -6,3 +6,6 @@ venv/
 *.tmp
 .DS_Store
 Thumbs.db
+
+dist/
+_test_dist/
