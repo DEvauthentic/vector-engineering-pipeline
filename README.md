@@ -65,8 +65,9 @@ Le Blueprint ci-dessous est généré directement depuis les coordonnées réell
 
 ---
 
-## Mises en garde : ce que ce pipeline ne fait pas
+## Mises en garde : ce que ce pipeline ne fait pas (et pourquoi il ne bride pas la créativité)
 
+- **Aucune limite créative sur le style ou le nombre de couleurs :** les règles techniques (`0 <text>`, `0 <stroke>`, `0` raster caché, `TrimBox`/`BleedBox`, `CMJN FOGRA39`) sont des **normes de construction**, exactement comme le béton armé en architecture — elles n'imposent ni style, ni nombre de couleurs fixe (`2`, `4`, `6` ou `N` couches séparées proprement, tant qu'une variante monochrome `K100` existe en parallèle).
 - **Il ne remplace pas la stratégie de marque** ni l'enquête terrain auprès d'un client.
 - **Il ne remplace pas la recherche d'antériorité juridique** (OAPI, INPI, EUIPO).
 - **Il ne remplace pas le designer :** un fichier techniquement `compliant: true` peut rester banal ou mal équilibré optiquement.
